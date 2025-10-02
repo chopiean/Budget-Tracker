@@ -1,0 +1,81 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* App container */
+.app-container {
+  font-family: Arial, sans-serif;
+}
+
+/* Header bar */
+.app-header {
+  width: 2000px;
+  background-color: #1976d2;
+  color: white;
+  padding: 3px 20px;
+  text-align: left;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Navigation */
+.app-nav {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  margin: 10px 0 20px 20px;
+}
+
+.app-nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: normal;
+}
+
+.app-nav a.active {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* Content */
+.app-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 86vh;
+}
